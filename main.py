@@ -6,14 +6,14 @@ The recipe is a 30.0g, 15% scent EDP: 4.5g of scent materials
 patchouli, cedar) in 25.5g of perfumer's alcohol. Coffee and vanilla
 carry the largest weights, the white flowers sit in the heart, and
 patchouli/cedar keep the base dry. The program is deterministic:
-no input, no network, the same 990 characters on every run.
+no input, no network, the same 982 characters on every run.
 """
 
 import os
 
 ENTRY = (
     "Inspired-by Black Opium EDP, 30.0g (~35ml, 15% scent).\n"
-    "Weigh on a 0.1g scale into clean glass:\n"
+    "Tare a 0.1g scale, weigh into clean glass:\n"
     "Top: pear accord (skin-safe) 0.5g, pink pepper oil 0.2g, orange blossom absolute 0.4g.\n"
     "Heart: black coffee CO2 extract 0.8g, jasmine absolute 0.5g.\n"
     "Base: vanilla absolute 1.0g, patchouli oil 0.6g, cedarwood oil 0.5g.\n"
@@ -22,7 +22,7 @@ ENTRY = (
     "Add base, heart, top (clean pipette each); swirl 1 minute. "
     "2) Add alcohol, cap, shake 30 seconds; label date/ingredients. "
     "3) Macerate sealed dark/cool 14 days, swirl daily week one; cure 7 days; "
-    "decant to a spray bottle. Test on a blotter, not skin, while maturing.\n"
+    "decant to a spray bottle. Blotter-test only while maturing.\n"
     "Safety: flammable; keep from flames, eyes, broken skin. Never wear undiluted. "
     "Check each supplier's IFRA skin limit; reduce anything above it. "
     "Patch-test one spray inside the elbow, wait 24-48 hours, stop if itching/redness. "
