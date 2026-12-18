@@ -4,7 +4,7 @@
 Batch size is 30 grams total. Fragrance materials make up
 4.5 grams, which is fifteen percent, and perfumer alcohol
 makes up the remaining 25.5 grams. Coffee and vanilla lead,
-white flowers support them, and woods keep the drydown tidy.
+white flowers support them, woods keep the drydown tidy.
 """
 
 import os
@@ -24,7 +24,7 @@ LINES = [
     "Safety: flammable. Keep from flames, eyes, broken skin. Never undiluted.",
     "Check supplier IFRA limits; reduce anything above its limit.",
     "Patch test inside elbow, wait 24-48 hours, stop if itching or redness.",
-    "Store dark, use within 12 months.",
+    "Keep dark, use within 12 months.",
 ]
 
 ENTRY = "\n".join(LINES)
