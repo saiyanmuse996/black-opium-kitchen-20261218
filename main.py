@@ -6,7 +6,7 @@ The recipe is a 30.0g, 15% scent EDP: 4.5g of scent materials
 patchouli, cedar) in 25.5g of perfumer's alcohol. Coffee and vanilla
 carry the largest weights, the white flowers sit in the heart, and
 patchouli/cedar keep the base dry. The program is deterministic:
-no input, no network, the same 992 characters on every run.
+no input, no network, the same 990 characters on every run.
 """
 
 import os
@@ -17,11 +17,11 @@ ENTRY = (
     "Top: pear accord (skin-safe) 0.5g, pink pepper oil 0.2g, orange blossom absolute 0.4g.\n"
     "Heart: black coffee CO2 extract 0.8g, jasmine absolute 0.5g.\n"
     "Base: vanilla absolute 1.0g, patchouli oil 0.6g, cedarwood oil 0.5g.\n"
-    "Carrier: perfumer's alcohol, 95% ethanol (not vodka), 25.5g.\n"
+    "Carrier: perfumer's alcohol 95% (not vodka) 25.5g. Scent total 4.5g.\n"
     "1) Work ventilated, gloves on. Warm thick absolutes sealed in warm water 5 minutes. "
     "Add base, heart, top (clean pipette each); swirl 1 minute. "
     "2) Add alcohol, cap, shake 30 seconds; label date/ingredients. "
-    "3) Macerate sealed, dark/cool, 14 days, swirling daily week one; cure 7 more days; "
+    "3) Macerate sealed dark/cool 14 days, swirl daily week one; cure 7 days; "
     "decant to a spray bottle. Test on a blotter, not skin, while maturing.\n"
     "Safety: flammable; keep from flames, eyes, broken skin. Never wear undiluted. "
     "Check each supplier's IFRA skin limit; reduce anything above it. "
